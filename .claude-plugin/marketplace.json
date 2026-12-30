@@ -1,0 +1,12 @@
+{
+  "name": "rossbreadmore",
+  "description": "Agents Ross Breadmore made for designing prototypes",
+  "owner": { "name": "Ross Breadmore" },
+  "plugins": [
+    {
+      "name": "design-agent-team",
+      "source": "./",
+      "description": "Six agents that research, design, build and criticise a prototype, while you direct."
+    }
+  ]
+}

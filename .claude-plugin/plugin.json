@@ -1,0 +1,8 @@
+{
+  "name": "design-agent-team",
+  "description": "Six agents that research, design, build and criticise a prototype, while you direct.",
+  "author": { "name": "Ross Breadmore", "url": "https://rossbreadmore.com" },
+  "homepage": "https://rossbreadmore.com/lab/agents/",
+  "repository": "https://github.com/rossbreadmore/design-agent-team",
+  "license": "MIT"
+}
